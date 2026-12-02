@@ -1,6 +1,6 @@
 function memoryRepository() {
   let nextId = 1;
-  const tasks = [];
+  const tasks=[];
   return {
     async init() {},
     async list() {
